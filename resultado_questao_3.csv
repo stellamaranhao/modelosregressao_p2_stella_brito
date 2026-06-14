@@ -1,0 +1,7 @@
+﻿Metodo,Criterio,N_grupos,Variaveis selecionadas,CV_RMSE
+best subset,AIC,7,"reading score, writing score, gender, race/ethnicity, parental level of education, lunch, test preparation course",5.3632
+best subset,CV,7,"reading score, writing score, gender, race/ethnicity, parental level of education, lunch, test preparation course",5.3632
+stepwise,AIC,7,"reading score, gender, writing score, lunch, race/ethnicity, test preparation course, parental level of education",5.3632
+stepwise,CV,7,"reading score, gender, writing score, lunch, race/ethnicity, test preparation course, parental level of education",5.3632
+adaLASSO,AIC,7,"reading score, writing score, gender, race/ethnicity, parental level of education, lunch, test preparation course",5.3632
+adaLASSO,CV,7,"reading score, writing score, gender, race/ethnicity, parental level of education, lunch, test preparation course",5.3632
